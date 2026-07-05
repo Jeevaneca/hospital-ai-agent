@@ -1,0 +1,48 @@
+{
+  "hospital": "Gandhi Hospital, Hyderabad",
+  "departments": {
+    "Cardiology": {
+      "telugu": "గుండె / కార్డియాలజీ",
+      "hindi": "हृदय / कार्डियोलॉजी",
+      "doctors": [
+        {"name": "Dr. Rajesh Kumar", "slots": ["Tomorrow 10:00 AM", "Tomorrow 11:30 AM", "Tomorrow 3:00 PM"]},
+        {"name": "Dr. Priya Sharma", "slots": ["Tomorrow 9:00 AM", "Tomorrow 2:00 PM"]}
+      ]
+    },
+    "General Medicine": {
+      "telugu": "జనరల్ మెడిసిన్",
+      "hindi": "सामान्य चिकित्सा",
+      "doctors": [
+        {"name": "Dr. Anil Reddy", "slots": ["Today 4:00 PM", "Tomorrow 10:00 AM", "Tomorrow 12:00 PM"]}
+      ]
+    },
+    "Orthopedics": {
+      "telugu": "ఆర్థోపెడిక్స్ / ఎముకల డాక్టర్",
+      "hindi": "हड्डी रोग / ऑर्थोपेडिक्स",
+      "doctors": [
+        {"name": "Dr. Suresh Rao", "slots": ["Tomorrow 11:00 AM", "Tomorrow 4:30 PM"]}
+      ]
+    },
+    "Pediatrics": {
+      "telugu": "పిల్లల డాక్టర్ / పీడియాట్రిక్స్",
+      "hindi": "बाल रोग / पीडियाट्रिक्स",
+      "doctors": [
+        {"name": "Dr. Lakshmi Devi", "slots": ["Today 5:00 PM", "Tomorrow 9:30 AM"]}
+      ]
+    },
+    "Dermatology": {
+      "telugu": "చర్మ వ్యాధి / డెర్మటాలజీ",
+      "hindi": "त्वचा रोग / डर्मेटोलॉजी",
+      "doctors": [
+        {"name": "Dr. Meena Gupta", "slots": ["Tomorrow 10:30 AM", "Tomorrow 1:00 PM"]}
+      ]
+    }
+  },
+  "facilities": {
+    "OPD": {"location": "Ground Floor, Block A", "telugu": "గ్రౌండ్ ఫ్లోర్, బ్లాక్ A"},
+    "Laboratory": {"location": "First Floor, Block B", "telugu": "మొదటి అంతస్తు, బ్లాక్ B"},
+    "Blood Bank": {"location": "Ground Floor, Block C", "telugu": "గ్రౌండ్ ఫ్లోర్, బ్లాక్ C"},
+    "Pharmacy": {"location": "Ground Floor, Main Entrance", "telugu": "గ్రౌండ్ ఫ్లోర్, ప్రధాన ద్వారం"},
+    "Emergency": {"location": "Ground Floor, Block A (24/7)", "telugu": "గ్రౌండ్ ఫ్లోర్, బ్లాక్ A (24/7)"}
+  }
+}
